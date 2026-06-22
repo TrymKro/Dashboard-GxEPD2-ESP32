@@ -1,1 +1,9 @@
+# WiFi credentials — never commit
 secrets.h
+
+# GxEPD2 library helper files (not project-specific)
+GxEPD2_display_selection_added.h
+GxEPD2_display_selection_new_style.h
+GxEPD2_selection_check.h
+GxEPD2_wiring_examples.h
+AGENTS.md
