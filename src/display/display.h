@@ -19,7 +19,7 @@
 #include <Arduino.h>
 #include <time.h>
 #include <GxEPD2_BW.h>
-#include "config.h"
+#include "config/config.h"
 #include "Serif24pt.h"
 #include "Serif64pt.h"
 #include "weathericons.h"

@@ -28,7 +28,7 @@ Displays clock, current weather, and a 4-column forecast on an 800×480 e-paper 
    #define ssid     "your_wifi_ssid"
    #define password "your_wifi_password"
    ```
-2. Edit `config.h` to set `CITY_NAME`, `LAT`, `LON`, `gmtOffset_sec`, `daylightOffset_sec`.
+2. Edit `src/config/config.h` and `src/config/config.cpp` to set `CITY_NAME`, `LAT`, `LON`, `gmtOffset_sec`, `daylightOffset_sec`.
 3. Upload to your ESP32 from Arduino IDE.
 
 ## File Layout
@@ -36,14 +36,14 @@ Displays clock, current weather, and a 4-column forecast on an 800×480 e-paper 
 | File / folder | Purpose |
 |---|---|
 | `Dashboard.ino` | Entry point — `setup()` + `loop()` only |
-| `config.h` / `config.cpp` | User settings, data structs, shared constants |
-| `display.h` / `display.cpp` | Drawing functions (clock, date, weather, forecast, icons) |
-| `network.h` / `network.cpp` | HTTP + JSON parsing for MET Norway APIs |
-| `weathericons.h` | 83 generated 1‑bit icon bitmaps + lookup index |
-| `GxEPD2_display_selection.h` | Display initialisation with pinout |
-| `Serif24pt.h` | Custom 24‑pt serif font (full character set) |
-| `Serif64pt.h` | Custom 64‑pt serif font (digits + colon) |
 | `secrets.h` | WiFi credentials — **do not commit** |
+| `src/config/config.h` / `.cpp` | User settings, data structs, shared constants |
+| `src/display/display.h` / `.cpp` | Drawing functions (clock, date, weather, forecast, icons) |
+| `src/display/Serif24pt.h` | Custom 24‑pt serif font (full character set) |
+| `src/display/Serif64pt.h` | Custom 64‑pt serif font (digits + colon) |
+| `src/display/weathericons.h` | 83 generated 1‑bit icon bitmaps + lookup index |
+| `src/display/GxEPD2_display_selection.h` | Display initialisation with pinout |
+| `src/network/network.h` / `.cpp` | HTTP + JSON parsing for MET Norway APIs |
 
 ## APIs Used
 

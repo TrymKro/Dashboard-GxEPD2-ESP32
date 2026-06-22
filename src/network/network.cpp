@@ -15,7 +15,7 @@
  */
 
 #include "network.h"
-#include "display.h"
+#include "display/display.h"
 
 const String USER_AGENT = "DashboardESP32/1.0 (ESP32; +https://github.com/TrymKro/Dashboard-GxEPD2-ESP32)";
 

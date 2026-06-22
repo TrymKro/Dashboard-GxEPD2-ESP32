@@ -17,9 +17,9 @@
  *  2. Set your location in config.h:  CITY_NAME, LAT, LON, gmtOffset_sec
  */
 
-#include "config.h"
-#include "display.h"
-#include "network.h"
+#include "config/config.h"
+#include "display/display.h"
+#include "network/network.h"
 #include "secrets.h"
 
 /* ─────────────────────────────────────────────

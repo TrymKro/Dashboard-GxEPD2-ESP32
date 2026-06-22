@@ -7,3 +7,9 @@ GxEPD2_display_selection_new_style.h
 GxEPD2_selection_check.h
 GxEPD2_wiring_examples.h
 AGENTS.md
+
+# GxEPD2 helper files in subdirectories (user-generated copies)
+src/display/GxEPD2_display_selection_added.h
+src/display/GxEPD2_display_selection_new_style.h
+src/display/GxEPD2_selection_check.h
+src/display/GxEPD2_wiring_examples.h

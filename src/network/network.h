@@ -21,7 +21,7 @@
 #include <WiFi.h>
 #include <HTTPClient.h>
 #include <ArduinoJson.h>
-#include "config.h"
+#include "config/config.h"
 
 /** Fetch current weather from nowcast/2.0/complete. Returns true on success. */
 bool fetchWeather();
